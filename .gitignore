@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.png
+*.jtl
+*.log
+report.html
+lighthouse_report.json
